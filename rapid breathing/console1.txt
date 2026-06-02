@@ -1,0 +1,63 @@
+================================================
+  Dual-Sensor Breath Rate Monitor — Ready
+==================================================
+
+  Press ENTER when you are ready to start...
+
+  GO! Begin breathing with the metronome.
+
+Raw ADC: Serial<id=0x1a3034c1570, open=True>(port='COM3', baudrate=115200, bytesize=8, parity='N', stopbits=1, timeout=1, xonxoff=False, rtscts=False, dsrdtr=False)
+Connected to COM3. Recording for 30s...
+
+  [TMP61] t=2.9s  20.5 BPM  (cycle=2.9s)
+  [TMP61-pending]     t=2.9s  (waiting for rubber...)
+  [Rubber] t=4.8s  48.4 BPM  (cycle=1.2s)
+  [FUSED-both]        t=4.8s  47.6 BPM
+  [TMP61] t=4.8s  48.8 BPM  (cycle=1.2s)
+  [TMP61-pending]     t=4.8s  (waiting for rubber...)
+  [Rubber] t=7.2s  42.0 BPM  (cycle=1.4s)
+  [FUSED-both]        t=7.2s  42.2 BPM
+  [Rubber] t=9.5s  42.9 BPM  (cycle=1.4s)
+  [FUSED-rubber_only] t=9.5s  42.9 BPM
+  [TMP61] t=9.6s  48.4 BPM  (cycle=1.2s)
+  [TMP61-pending]     t=9.6s  (waiting for rubber...)
+  [Rubber] t=12.1s  38.2 BPM  (cycle=1.6s)
+  [FUSED-both]        t=12.1s  38.5 BPM
+  [TMP61] t=12.1s  39.2 BPM  (cycle=1.5s)
+  [TMP61-pending]     t=12.1s  (waiting for rubber...)
+  [Rubber] t=14.7s  37.0 BPM  (cycle=1.6s)
+  [FUSED-both]        t=14.7s  37.1 BPM
+  [TMP61] t=14.8s  37.7 BPM  (cycle=1.6s)
+  [TMP61-pending]     t=14.8s  (waiting for rubber...)
+  [TMP61] t=17.3s  48.8 BPM  (cycle=1.2s)
+  [TMP61-pending]     t=17.3s  (waiting for rubber...)
+  [Rubber] t=17.6s  35.1 BPM  (cycle=1.7s)
+  [FUSED-both]        t=17.6s  35.5 BPM
+  [TMP61] t=19.9s  36.4 BPM  (cycle=1.6s)
+  [TMP61-pending]     t=19.9s  (waiting for rubber...)
+  [Rubber] t=20.0s  34.1 BPM  (cycle=1.8s)
+  [FUSED-both]        t=20.0s  34.2 BPM
+  [TMP61] t=22.7s  38.7 BPM  (cycle=1.6s)
+  [TMP61-pending]     t=22.7s  (waiting for rubber...)
+  [Rubber] t=22.8s  32.3 BPM  (cycle=1.9s)
+  [FUSED-both]        t=22.8s  32.5 BPM
+  [Rubber] t=25.1s  38.0 BPM  (cycle=1.6s)
+  [FUSED-rubber_only] t=25.1s  38.0 BPM
+  [TMP61] t=25.2s  36.6 BPM  (cycle=1.6s)
+  [TMP61-pending]     t=25.2s  (waiting for rubber...)
+  [Rubber] t=27.4s  45.8 BPM  (cycle=1.3s)
+  [FUSED-both]        t=27.4s  45.5 BPM
+  [TMP61] t=27.5s  46.5 BPM  (cycle=1.3s)
+  [TMP61-pending]     t=27.5s  (waiting for rubber...)
+
+30s reached — stopping capture.
+Plot saved: breath_result_dual.png
+rubber BPM rates -> c:\Users\.venv\Scripts\breath_rates_rubber.csv
+tmp61 BPM rates -> c:\Users\.venv\Scripts\breath_rates_tmp61.csv
+Fused BPM      -> c:\Users\.venv\Scripts\breath_rates_fused.csv
+Excel raw ADC samples -> c:\Users\.venv\Scripts\breath_raw_dual.xlsx
+
+--- Summary (30s) ---
+Rubber  : 10 cycles | Mean=39.4 | Std=5.0 | Min=32.3 | Max=48.4 BPM
+TMP61   : 10 cycles | Mean=40.2 | Std=8.2 | Min=20.5 | Max=48.8 BPM
+Fused   : 10 cycles | Mean=39.4 | Std=4.7 | Min=32.5 | Max=47.6 BPM

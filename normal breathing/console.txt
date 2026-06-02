@@ -1,0 +1,43 @@
+==================================================
+  Dual-Sensor Breath Rate Monitor — Ready
+==================================================
+
+  Press ENTER when you are ready to start...
+
+  GO! Begin breathing with the metronome.
+
+Raw ADC: Serial<id=0x22dd0645cc0, open=True>(port='COM3', baudrate=115200, bytesize=8, parity='N', stopbits=1, timeout=1, xonxoff=False, rtscts=False, dsrdtr=False)
+Connected to COM3. Recording for 50s...
+
+  [Rubber] t=6.8s  10.3 BPM  (cycle=5.8s)
+  [FUSED-rubber_only] t=6.8s  10.3 BPM
+  [TMP61] t=7.1s  8.4 BPM  (cycle=7.1s)
+  [TMP61-pending]     t=7.1s  (waiting for rubber...)
+  [TMP61] t=16.3s  8.3 BPM  (cycle=7.2s)
+  [TMP61-pending]     t=16.3s  (waiting for rubber...)
+  [Rubber] t=16.7s  9.9 BPM  (cycle=6.1s)
+  [FUSED-both]        t=16.7s  9.6 BPM
+  [TMP61] t=26.6s  9.0 BPM  (cycle=6.7s)
+  [TMP61-pending]     t=26.6s  (waiting for rubber...)
+  [Rubber] t=26.9s  8.7 BPM  (cycle=6.9s)
+  [FUSED-both]        t=26.9s  8.8 BPM
+  [TMP61] t=36.6s  9.3 BPM  (cycle=6.5s)
+  [TMP61-pending]     t=36.6s  (waiting for rubber...)
+  [Rubber] t=36.9s  9.0 BPM  (cycle=6.7s)
+  [FUSED-both]        t=36.9s  9.0 BPM
+  [TMP61] t=46.6s  9.0 BPM  (cycle=6.6s)
+  [TMP61-pending]     t=46.6s  (waiting for rubber...)
+  [Rubber] t=46.9s  9.0 BPM  (cycle=6.6s)
+  [FUSED-both]        t=46.9s  9.0 BPM
+
+50s reached — stopping capture.
+Plot saved: breath_result_dual.png
+rubber BPM rates -> c:\Users\.venv\Scripts\breath_rates_rubber.csv
+tmp61 BPM rates -> c:\Users\.venv\Scripts\breath_rates_tmp61.csv
+Fused BPM      -> c:\Users\.venv\Scripts\breath_rates_fused.csv
+Excel raw ADC samples -> c:\Users\.venv\Scripts\breath_raw_dual.xlsx
+
+--- Summary (50s) ---
+Rubber  : 5 cycles | Mean=9.4 | Std=0.6 | Min=8.7 | Max=10.3 BPM
+TMP61   : 5 cycles | Mean=8.8 | Std=0.4 | Min=8.3 | Max=9.3 BPM
+Fused   : 5 cycles | Mean=9.3 | Std=0.5 | Min=8.8 | Max=10.3 BPM
